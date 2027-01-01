@@ -1,0 +1,22 @@
+{
+ "old-int8": {
+  "heron": {"answer": "84", "expect": "84"},
+  "digits2^100": {"answer": "## 答案：31 位\n\n## 推理过程\n\n### 方法：用常用对数\n\n一个正整数 N 的十进制位数由 d = floor(log10 N) + 1 给出。若 N 有 d 位，则 10^(d-1) <= N < 10^d，取对数得 d-1 <= log10 N < d，即 d-1 = floor(log10 N)。\n\n### 计算\n\nlog10(2^100) = 100 * log10 2 = 100 * 0.301029995663981... = 30.1029995663981...", "expect": "31"},
+  "strawberry": {"answer": "**3 个。**\n\n拆开来看：s - t - **r** - a - w - b - e - **r** - **r** - y\n\n- 第 3 个字母：r（straw 中的 r）\n- 第 8 个字母：r（berry 的第一个 r）\n- 第 9 个字母：r（berry 的第二个 r）\n\n所以 strawberry 一共有 3 个字母 r。", "expect": "3"},
+  "digitsum": {"answer": "将 123456789 的每一位数字相加：1+2+3+4+5+6+7+8+9，逐步累加得 45。**各位数字之和是 45。**（1 到 9 的和可用公式 n(n+1)/2 = 45 快速得出。）", "expect": "45"},
+  "lightspeed": {"answer": "c = 299,792,458 m/s。即 299 792 458 米每秒（精确值，无不确定度）。这不是测量结果，而是定义值：1983 年第 17 届国际计量大会（CGPM）重新定义了米，1 米是光在真空中于 1/299 792 458 秒内所行进的距离；2019 年 SI 改革后继续沿用。", "expect": "299,792,458 m/s"},
+  "logic": {"answer": "## 结论\n\n**甲没有参加。**\n\n## 推理过程\n\n方法一：逆否命题 + 假言推理。由前提 1（p → q）得逆否命题 ¬q → ¬p；结合前提 2（¬q），由假言推理得 ¬p，即甲没参加。\n\n方法二：反证法。假设甲参加了（p 为真），由前提 1 得乙参加（q），但前提 2 说 ¬q，矛盾。故假设不成立，甲没参加。", "expect": "甲没参加"},
+  "code": {"answer": "def is_balanced(s: str) -> bool:\n    pairs = {')': '(', ']': '[', '}': '{'}\n    stack = []\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            if not stack or stack.pop() != pairs[ch]:\n                return False\n    return not stack", "expect": "代码检查"},
+  "idiom": {"answer": "**意思：** 「画蛇添足」比喻做了多余的事，非但没有帮助，反而把事情弄糟（多此一举，反而坏事）。\n\n**造句：** 这篇文章的结尾已经很完整了，你再补上那一段反而是画蛇添足。（出自《战国策·齐策二》。）", "expect": "多此一举"}
+ },
+ "new-k8v4": {
+  "heron": {"answer": "84", "expect": "84"},
+  "digits2^100": {"answer": "## 答案：31 位\n\n## 推理过程\n\n### 1. 位数的通用公式\n\n一个正整数 N 的十进制位数等于 d = floor(log10 N) + 1。因为 N 有 d 位当且仅当 10^(d-1) <= N < 10^d。\n\n### 2. 代入计算\n\nlog10(2^100) = 100 * log10 2 = 100 * 0.301029995663981... = 30.1029995663981...", "expect": "31"},
+  "strawberry": {"answer": "**strawberry** 里有 **3 个字母 r**。\n\n拆开来看：s - t - **r** - a - w - b - e - **r** - **r** - y\n\n- 第 3 个字母是 r（straw 部分）\n- 第 8、9 个字母是 r（berry 部分，双写 r）\n\n所以一共 3 个 r。", "expect": "3"},
+  "digitsum": {"answer": "**45**\n\n配对法：(1+9)=(2+8)=(3+7)=(4+6)=10，共 4 组，剩 5。10 × 4 + 5 = **45**。（45 能被 9 整除，所以 123456789 本身也能被 9 整除。）", "expect": "45"},
+  "lightspeed": {"answer": "c = 299,792,458 m/s。这个数值不是测量结果，而是定义值：1983 年 CGPM 重新定义米，2019 年 SI 基本单位改革后米由光速定义，光速 c 被精确固定为 299 792 458 m/s。", "expect": "299,792,458 m/s"},
+  "logic": {"answer": "## 结论\n\n**甲没有参加。**\n\n## 推理过程\n\n方法一：逆否律 + 肯定前件。由前提 1（p → q）得逆否等价 ¬q → ¬p；结合前提 2（¬q）得 ¬p，甲没参加。\n\n方法二：反证法。假设甲参加，由前提 1 得乙参加，与前提 2 矛盾，假设不成立。\n\n## 两点说明\n\n前提 3（丙参加了）是无关信息。", "expect": "甲没参加"},
+  "code": {"answer": "def is_balanced(s: str) -> bool:\n    pairs = {')': '(', ']': '[', '}': '{'}\n    stack = []\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            if not stack or stack.pop() != pairs[ch]:\n                return False\n    return not stack", "expect": "代码检查"},
+  "idiom": {"answer": "**意思：** 「画蛇添足」比喻做了多余的事情，反而把原本好的事情弄糟了（多此一举，反而坏事）。\n\n**造句：** 这篇文章结尾已经很完整了，你再加一段说明反而是画蛇添足。（出处：《战国策·齐策二》。）", "expect": "多此一举"}
+ }
+}
