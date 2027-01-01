@@ -1,0 +1,31 @@
+{
+ "config": ["--max-context", "524288", "--kv", "k8v4", "--max-running", "1", "--ple-io", "direct", "--vision", "dynamic", "--resident-budget-gib", "7", "--vram-reserve-mib", "256", "--ram-reserve-mib", "1024"],
+ "tokens_per_para": 210.28,
+ "ladder": [
+  {
+   "target": 100000,
+   "paras": 476,
+   "runs": [
+    {"pp": 99992, "ct": 213, "ttft": 18.8, "decode": 174.0, "prefill_tok_s": 5318.0},
+    {"pp": 99992, "ct": 212, "ttft": 0.98, "decode": 247.9, "prefill_tok_s": 101686.0}
+   ]
+  },
+  {
+   "target": 200000,
+   "paras": 951,
+   "runs": [
+    {"pp": 199742, "ct": 137, "ttft": 43.28, "decode": 92.5, "prefill_tok_s": 4615.0},
+    {"pp": 199742, "ct": 287, "ttft": 1.89, "decode": 218.5, "prefill_tok_s": 105780.0}
+   ]
+  },
+  {
+   "target": 400000,
+   "paras": 1902,
+   "runs": [
+    {"pp": 399461, "ct": 216, "ttft": 89.01, "decode": 122.2, "prefill_tok_s": 4488.0},
+    {"pp": 399461, "ct": 210, "ttft": 1.45, "decode": 135.3, "prefill_tok_s": 275853.0}
+   ]
+  }
+ ],
+ "note": "run[0]=cold cache (fresh content), run[1]=warm cache (KV hit from repeat request). ttft_med/decode_med in raw file omitted here; see case README for medians."
+}
