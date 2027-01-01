@@ -1,0 +1,46 @@
+[
+ {
+  "arm": "base512",
+  "flags": ["--max-context", "524288", "--kv", "int8", "--max-running", "1", "--kv-resident", "20480", "--ple-io", "direct", "--vision", "dynamic", "--resident-budget-gib", "6", "--ram-reserve-mib", "1024"],
+  "short_med": 151.8,
+  "short_runs": [
+   {"pp": 82, "ct": 600, "ttft": 3.7, "decode": 123.7},
+   {"pp": 82, "ct": 600, "ttft": 3.77, "decode": 160.5},
+   {"pp": 82, "ct": 600, "ttft": 3.52, "decode": 151.8}
+  ],
+  "long60": {"pp": 32582, "ct": 139, "ttft": 11.72, "decode": 74.0}
+ },
+ {
+  "arm": "k8v4-b7-v256",
+  "flags": ["--max-context", "524288", "--kv", "k8v4", "--max-running", "1", "--ple-io", "direct", "--vision", "dynamic", "--resident-budget-gib", "7", "--vram-reserve-mib", "256", "--ram-reserve-mib", "1024"],
+  "short_med": 244.8,
+  "short_runs": [
+   {"pp": 82, "ct": 600, "ttft": 2.57, "decode": 208.0},
+   {"pp": 82, "ct": 600, "ttft": 2.56, "decode": 244.8},
+   {"pp": 82, "ct": 600, "ttft": 2.59, "decode": 248.9}
+  ],
+  "long60": {"pp": 32582, "ct": 308, "ttft": 10.1, "decode": 237.8}
+ },
+ {
+  "arm": "k8v4-b99",
+  "flags": ["--max-context", "524288", "--kv", "k8v4", "--max-running", "1", "--ple-io", "direct", "--vision", "dynamic", "--resident-budget-gib", "99", "--ram-reserve-mib", "1024"],
+  "short_med": 246.2,
+  "short_runs": [
+   {"pp": 82, "ct": 600, "ttft": 2.07, "decode": 236.8},
+   {"pp": 82, "ct": 600, "ttft": 2.22, "decode": 246.2},
+   {"pp": 82, "ct": 600, "ttft": 2.21, "decode": 260.6}
+  ],
+  "long60": {"pp": 32582, "ct": 211, "ttft": 6.83, "decode": 257.7}
+ },
+ {
+  "arm": "int8-b8",
+  "flags": ["--max-context", "524288", "--kv", "int8", "--max-running", "1", "--kv-resident", "20480", "--ple-io", "direct", "--vision", "dynamic", "--resident-budget-gib", "8", "--ram-reserve-mib", "1024"],
+  "short_med": 160.8,
+  "short_runs": [
+   {"pp": 82, "ct": 600, "ttft": 3.36, "decode": 149.4},
+   {"pp": 82, "ct": 600, "ttft": 3.38, "decode": 160.8},
+   {"pp": 82, "ct": 600, "ttft": 3.4, "decode": 167.4}
+  ],
+  "long60": {"pp": 32582, "ct": 301, "ttft": 12.96, "decode": 157.3}
+ }
+]
