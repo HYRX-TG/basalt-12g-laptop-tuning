@@ -1,0 +1,41 @@
+[
+ {
+  "arm": "k8v4+v256",
+  "runs": [
+   {"completion_tokens": 600, "ttft": 2.34, "total": 4.79, "decode": 244.9},
+   {"completion_tokens": 600, "ttft": 2.44, "total": 4.78, "decode": 256.9},
+   {"completion_tokens": 600, "ttft": 2.34, "total": 4.83, "decode": 241.0},
+   {"completion_tokens": 600, "ttft": 2.49, "total": 4.99, "decode": 240.0},
+   {"completion_tokens": 600, "ttft": 2.26, "total": 4.62, "decode": 254.2}
+  ],
+  "decode_med": 244.9,
+  "decode_min": 240.0,
+  "decode_max": 256.9
+ },
+ {
+  "arm": "k8v4+budget99",
+  "runs": [
+   {"completion_tokens": 600, "ttft": 2.03, "total": 4.13, "decode": 285.7},
+   {"completion_tokens": 600, "ttft": 2.27, "total": 4.34, "decode": 290.8},
+   {"completion_tokens": 600, "ttft": 2.18, "total": 4.52, "decode": 256.3},
+   {"completion_tokens": 600, "ttft": 1.98, "total": 3.91, "decode": 311.5},
+   {"completion_tokens": 600, "ttft": 2.04, "total": 4.14, "decode": 286.0}
+  ],
+  "decode_med": 286.0,
+  "decode_min": 256.3,
+  "decode_max": 311.5
+ },
+ {
+  "arm": "k8v4+v256+budget99",
+  "runs": [
+   {"completion_tokens": 600, "ttft": 1.91, "total": 3.94, "decode": 296.2},
+   {"completion_tokens": 600, "ttft": 1.88, "total": 3.8, "decode": 311.9},
+   {"completion_tokens": 600, "ttft": 1.91, "total": 3.61, "decode": 352.1},
+   {"completion_tokens": 600, "ttft": 1.84, "total": 3.86, "decode": 296.7},
+   {"completion_tokens": 600, "ttft": 1.95, "total": 3.8, "decode": 324.2}
+  ],
+  "decode_med": 311.9,
+  "decode_min": 296.2,
+  "decode_max": 352.1
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "arm": "k8v4",
+  "flags": ["--kv", "k8v4"],
+  "runs": [
+   {"completion_tokens": 600, "ttft": 2.95, "total": 6.11, "decode": 190.1},
+   {"completion_tokens": 600, "ttft": 2.84, "total": 5.84, "decode": 199.6},
+   {"completion_tokens": 600, "ttft": 2.37, "total": 4.98, "decode": 229.5}
+  ],
+  "decode_med": 199.6,
+  "decode_max": 229.5,
+  "ttft_med": 2.84
+ },
+ {
+  "arm": "k8v4+vram256",
+  "flags": ["--kv", "k8v4", "--vram-reserve-mib", "256"],
+  "runs": [
+   {"completion_tokens": 600, "ttft": 2.62, "total": 5.14, "decode": 237.5},
+   {"completion_tokens": 600, "ttft": 2.38, "total": 4.87, "decode": 241.0},
+   {"completion_tokens": 600, "ttft": 2.38, "total": 4.77, "decode": 250.4}
+  ],
+  "decode_med": 241.0,
+  "decode_max": 250.4,
+  "ttft_med": 2.38
+ },
+ {
+  "arm": "k8v4+spec12",
+  "flags": ["--kv", "k8v4", "--spec", "12"],
+  "runs": [
+   {"completion_tokens": 600, "ttft": 2.78, "total": 5.71, "decode": 205.0},
+   {"completion_tokens": 600, "ttft": 2.71, "total": 5.51, "decode": 214.4},
+   {"completion_tokens": 600, "ttft": 2.51, "total": 5.0, "decode": 240.9}
+  ],
+  "decode_med": 214.4,
+  "decode_max": 240.9,
+  "ttft_med": 2.71
+ },
+ {
+  "arm": "k8v4+spec6",
+  "flags": ["--kv", "k8v4", "--spec", "6"],
+  "runs": [
+   {"completion_tokens": 600, "ttft": 2.68, "total": 5.66, "decode": 201.5},
+   {"completion_tokens": 600, "ttft": 2.63, "total": 5.43, "decode": 213.9},
+   {"completion_tokens": 600, "ttft": 2.49, "total": 5.13, "decode": 226.8}
+  ],
+  "decode_med": 213.9,
+  "decode_max": 226.8,
+  "ttft_med": 2.63
+ },
+ {
+  "arm": "k8v4+budgetauto",
+  "flags": ["--kv", "k8v4", "--resident-budget-gib", "99"],
+  "runs": [
+   {"completion_tokens": 600, "ttft": 2.06, "total": 4.57, "decode": 239.3},
+   {"completion_tokens": 600, "ttft": 2.23, "total": 4.6, "decode": 253.9},
+   {"completion_tokens": 600, "ttft": 2.32, "total": 4.83, "decode": 239.3}
+  ],
+  "decode_med": 239.3,
+  "decode_max": 253.9,
+  "ttft_med": 2.23
+ },
+ {
+  "arm": "k8v4+spec12+v256",
+  "flags": ["--kv", "k8v4", "--spec", "12", "--vram-reserve-mib", "256"],
+  "runs": [
+   {"completion_tokens": 600, "ttft": 2.53, "total": 5.19, "decode": 224.9},
+   {"completion_tokens": 600, "ttft": 2.47, "total": 5.25, "decode": 215.7},
+   {"completion_tokens": 600, "ttft": 2.38, "total": 5.32, "decode": 204.4}
+  ],
+  "decode_med": 215.7,
+  "decode_max": 224.9,
+  "ttft_med": 2.47
+ }
+]
